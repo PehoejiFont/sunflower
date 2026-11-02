@@ -1,0 +1,7 @@
+buildVariable: false
+removeOutlineOverlaps: false
+productionNames: false
+sources:
+  - Sunflower-Bold.glyphs
+  - Sunflower-Light.glyphs
+  - Sunflower-Medium.glyphs
